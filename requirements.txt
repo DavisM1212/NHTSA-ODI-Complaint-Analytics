@@ -68,7 +68,7 @@ ruptures==1.1.10
 scikit-learn==1.8.0
 scipy==1.17.1
 seaborn==0.13.2
-setuptools==82.0.0
+setuptools==83.0.0
 shellingham==1.5.4
 six==1.17.0
 smart_open==7.5.1
